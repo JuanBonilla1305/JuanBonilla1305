@@ -39,7 +39,7 @@
 
 <!-- CONTADORES VIVOS: los reescribe el workflow, no los toques a mano -->
 <!-- resumen:inicio -->
-<img src="https://img.shields.io/badge/229%20commits-%C3%BAltimos%2090%20d%C3%ADas-e10600?style=for-the-badge&labelColor=0b0b0b" />
+<img src="https://img.shields.io/badge/202%20commits-%C3%BAltimos%2090%20d%C3%ADas-e10600?style=for-the-badge&labelColor=0b0b0b" />
 &nbsp;
 <img src="https://img.shields.io/badge/11%20proyectos-7%20en%20GitHub-ff2a1f?style=for-the-badge&labelColor=0b0b0b" />
 <!-- resumen:fin -->
@@ -138,7 +138,7 @@ const juan = {
 
 | Proyecto | Descripción | Stack | 90 días |
 |:--|:--|:--:|:--:|
-| **[DevUP](https://github.com/BBMC-S-S-A/DevUP)** | Centro de mando de un equipo: multi-tenencia con aislamiento por fila, canales, llamadas con vídeo y pantalla, tablero de tareas en tiempo real. | `Fastify` `PostgreSQL 17` `WebRTC` `S3` `Docker` | 229<br><sub>anteayer</sub> |
+| **[DevUP](https://github.com/BBMC-S-S-A/DevUP)** | Centro de mando de un equipo: multi-tenencia con aislamiento por fila, canales, llamadas con vídeo y pantalla, tablero de tareas en tiempo real. | `Fastify` `PostgreSQL 17` `WebRTC` `S3` `Docker` | 202<br><sub>hoy</sub> |
 | **[domicilios-app](https://github.com/felipebaez07/domicilios-app)** | Domicilios en microservicios (auth, pedidos, tracking, notificaciones); metí mano en el despliegue remoto y la migración a MySQL. | `Node.js` `Microservicios` `MySQL` | 0<br><sub>hace 3 meses · ★ 2</sub> |
 
 ### 🎓 Universidad
@@ -146,7 +146,7 @@ const juan = {
 | Proyecto | Descripción | Stack | 90 días |
 |:--|:--|:--:|:--:|
 | **[Animales-Arquitectura](https://github.com/JuanBonilla1305/Animales-Arquitectura)** | Arquitectura hexagonal llevada a la práctica sobre un dominio simple. | `Node.js` `Hexagonal` | 0<br><sub>hace 8 meses</sub> |
-| **[Raffle System](https://github.com/JuanBonilla1305/raffle-system)** | Gestión automatizada de sorteos con lógica de asignación aleatoria. | `JavaScript` `SQL` | 0<br><sub>hace 9 meses</sub> |
+| **[Raffle System](https://github.com/JuanBonilla1305/raffle-system)** | Gestión automatizada de sorteos con lógica de asignación aleatoria. | `JavaScript` `SQL` | 0<br><sub>hace 10 meses</sub> |
 | **Lógica de automatización**<br><sub>9 proyectos locales</sub> | DLLs que resuelven la lógica de un robot con cuatro sensores, bandas, un lavadero y el llenado de botellas, para engancharlas a un simulador. | `C++` `Visual Studio` | — |
 | **Fundamentos móviles**<br><sub>2 proyectos locales</sub> | Base de Kotlin para móvil: control de flujo, funciones reutilizables y modelado con objetos. | `Kotlin` `IntelliJ` | — |
 <!-- proyectos:fin -->
