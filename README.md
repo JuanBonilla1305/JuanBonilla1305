@@ -39,7 +39,7 @@
 
 <!-- CONTADORES VIVOS: los reescribe el workflow, no los toques a mano -->
 <!-- resumen:inicio -->
-<img src="https://img.shields.io/badge/94%20commits-%C3%BAltimos%2090%20d%C3%ADas-e10600?style=for-the-badge&labelColor=0b0b0b" />
+<img src="https://img.shields.io/badge/73%20commits-%C3%BAltimos%2090%20d%C3%ADas-e10600?style=for-the-badge&labelColor=0b0b0b" />
 &nbsp;
 <img src="https://img.shields.io/badge/11%20proyectos-7%20en%20GitHub-ff2a1f?style=for-the-badge&labelColor=0b0b0b" />
 <!-- resumen:fin -->
@@ -123,7 +123,7 @@ const juan = {
 
 | Proyecto | Descripción | Stack | 90 días |
 |:--|:--|:--:|:--:|
-| **[Operación Pijao](https://github.com/JuanBonilla1305/web-operacion-pijao)**<br><sub>[GDD](https://github.com/JuanBonilla1305/gdd-operacion-pijao)</sub> | Plataformas 2D side-scrolling ambientado en Ibagué: combate, jefes y sprites propios. | `Unity` `C#` `Aseprite` | 0<br><sub>hace 7 meses</sub> |
+| **[Operación Pijao](https://github.com/JuanBonilla1305/web-operacion-pijao)**<br><sub>[GDD](https://github.com/JuanBonilla1305/gdd-operacion-pijao)</sub> | Plataformas 2D side-scrolling ambientado en Ibagué: combate, jefes y sprites propios. | `Unity` `C#` `Aseprite` | 0<br><sub>hace 8 meses</sub> |
 
 ### 🏗️ Productos y clientes
 
@@ -138,7 +138,7 @@ const juan = {
 
 | Proyecto | Descripción | Stack | 90 días |
 |:--|:--|:--:|:--:|
-| **[DevUP](https://github.com/BBMC-S-S-A/DevUP)** | Centro de mando de un equipo: multi-tenencia con aislamiento por fila, canales, llamadas con vídeo y pantalla, tablero de tareas en tiempo real. | `Fastify` `PostgreSQL 17` `WebRTC` `S3` `Docker` | 94<br><sub>anteayer</sub> |
+| **[DevUP](https://github.com/BBMC-S-S-A/DevUP)** | Centro de mando de un equipo: multi-tenencia con aislamiento por fila, canales, llamadas con vídeo y pantalla, tablero de tareas en tiempo real. | `Fastify` `PostgreSQL 17` `WebRTC` `S3` `Docker` | 73<br><sub>hace 3 días</sub> |
 | **[domicilios-app](https://github.com/felipebaez07/domicilios-app)** | Domicilios en microservicios (auth, pedidos, tracking, notificaciones); metí mano en el despliegue remoto y la migración a MySQL. | `Node.js` `Microservicios` `MySQL` | 0<br><sub>hace 3 meses · ★ 2</sub> |
 
 ### 🎓 Universidad
